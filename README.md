@@ -1,5 +1,5 @@
 ## Hi there 👋
-Soy estudiante de Ingeniería en Informática en la Universidad Santo Tomás, con una fuerte motivación por el desarrollo de software y la tecnología. Me enfoco en crear soluciones simples, funcionales y útiles, mientras continúo fortaleciendo mis habilidades técnicas y adquiriendo experiencia práctica.
+Soy estudiante de Ingeniería en Informática del instituto Santo Tomás, con una fuerte motivación por el desarrollo de software y la tecnología. Me enfoco en crear soluciones simples, funcionales y útiles, mientras continúo fortaleciendo mis habilidades técnicas y adquiriendo experiencia práctica.
 
 💻 Actualmente trabajo con lenguajes como Python, Java y C#, desarrollando proyectos que me permiten aplicar lógica de programación, resolver problemas y mejorar mis buenas prácticas de desarrollo. También tengo experiencia en bases de datos, incluyendo diseño, consultas y gestión con MySQL y PHP.
 
